@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERLINE 12 — Clear Run</title>
+<style>
+  html,body{margin:0;padding:0;width:1280px;height:800px;overflow:hidden;background:#1a120e;font-family:Arial,sans-serif}
+  #app{position:absolute;inset:0}
+  #app canvas{display:block;width:1280px;height:800px}
+  #hud-root{position:absolute;inset:0;pointer-events:none}
+  #overlay{position:absolute;inset:0;display:none;pointer-events:none}
+  .panel{position:absolute;inset:0;background:rgba(8,10,16,.82);color:#e8f0ff;padding:36px 44px;box-sizing:border-box}
+  .b-title{font-size:34px;font-weight:900;letter-spacing:2px;color:#ffc400}
+  .b-sub{font-size:16px;color:#9fb8e8;margin:6px 0 18px}
+  .b-cols{display:flex;gap:26px}
+  .b-col{flex:1;font-size:14px;line-height:1.65}
+  .b-h{font-weight:900;color:#7be495;letter-spacing:1px;font-size:14px;margin-bottom:6px}
+  .log{font-size:13px;line-height:1.7}
+  .log .lt{color:#ffc400;font-weight:700;margin-right:6px}
+  .pick{background:rgba(255,196,0,.12);border:1px solid rgba(255,196,0,.4);border-radius:4px;padding:6px 10px;margin:5px 0}
+  .t-name{font-size:64px;font-weight:900;letter-spacing:4px;color:#ffc400;margin-top:120px}
+  .t-sub{font-size:26px;letter-spacing:3px;color:#fff;margin-top:6px}
+  .t-tag{font-size:16px;color:#bcd0ff;margin-top:18px;max-width:760px;line-height:1.5}
+  .t-menu{font-size:20px;line-height:2;margin-top:34px;color:#fff}
+  .t-menu div:first-child{color:#7be495;font-weight:900}
+  .t-saves{font-size:14px;color:#9fb8e8;margin-top:30px}
+  .t-ctl{font-size:13px;color:#5a6a88;margin-top:14px;letter-spacing:1px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="hud-root"></div>
+<div id="overlay"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
